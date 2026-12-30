@@ -1,0 +1,22 @@
+{
+  "name": "threadguru",
+  "displayName": "ThreadGuru",
+  "version": "1.0.0",
+  "description": "Plan, write, schedule and publish Threads posts from Claude: drafts in your voice, a content calendar, replies under your own posts and growth analytics, through the official Threads API.",
+  "author": {
+    "name": "Flowsell, Inc.",
+    "email": "dear@threadguru.ai",
+    "url": "https://threadguru.ai"
+  },
+  "homepage": "https://threadguru.ai",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "threads",
+    "social-media",
+    "scheduling",
+    "analytics",
+    "content",
+    "creator"
+  ],
+  "privacyPolicyUrl": "https://app.threadguru.ai/privacy"
+}
