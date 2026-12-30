@@ -1,6 +1,6 @@
 ---
 name: threads-repurpose-content
-description: Turn existing material into Threads posts with ThreadGuru when the user pastes or shares notes, an article, a blog post, a newsletter, a video or podcast transcript, a LinkedIn or Instagram caption, or a long text and asks to make Threads posts out of it. Saves drafts only.
+description: Turn existing material into Threads posts with ThreadGuru when the user pastes or shares notes, an article, a blog post, a newsletter, a video or podcast transcript, a LinkedIn or Instagram caption, or a long text and asks to make Threads posts out of it. Saves drafts, and schedules them only after approval.
 ---
 
 # Repurpose content into Threads posts

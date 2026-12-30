@@ -1,6 +1,6 @@
 ---
 name: threads-viral-drafts
-description: Write Threads posts in the user's own voice with ThreadGuru when they ask for post ideas, drafts, a viral or engaging Threads post, a post about a topic, or "what should I post today". Saves drafts only.
+description: Write Threads posts in the user's own voice with ThreadGuru when they ask for post ideas, drafts, a viral or engaging Threads post, a post about a topic, or "what should I post today". ThreadGuru's AI, an OpenAI model run through OpenRouter, writes the drafts. Edits, schedules or publishes them only after approval.
 ---
 
 # Scroll-stopping Threads drafts

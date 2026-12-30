@@ -1,6 +1,6 @@
 ---
 name: threads-growth-audit
-description: Audit a Threads account with ThreadGuru when the user asks why their Threads isn't growing, how their account is doing, what works or doesn't, or for a performance review of the last weeks. Gives numbers, best and weakest posts, best posting times, 3 fixes and drafts that apply them.
+description: Audit a Threads account with ThreadGuru when the user asks why their Threads isn't growing, how their account is doing, what works or doesn't, or for a performance review of the last weeks. Gives numbers, best and weakest posts, best posting times, 3 fixes and, if wanted, drafts that apply them. ThreadGuru's AI, an OpenAI model run through OpenRouter, writes the drafts.
 ---
 
 # Threads growth audit

@@ -1,6 +1,6 @@
 ---
 name: threads-remix-best-post
-description: Reuse what already worked on Threads with ThreadGuru when the user asks to repost, recycle or remix their best post, write more posts like a top post, or double down on a winner. Explains why the post worked and writes new drafts on the same idea.
+description: Reuse what already worked on Threads with ThreadGuru when the user asks to repost, recycle or remix their best post, write more posts like a top post, or double down on a winner. Explains why the post worked and writes new drafts on the same idea, with Claude or with ThreadGuru's AI, an OpenAI model run through OpenRouter. Schedules or publishes only after approval.
 ---
 
 # Remix the best post

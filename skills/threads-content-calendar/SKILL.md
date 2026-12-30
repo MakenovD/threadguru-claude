@@ -1,6 +1,6 @@
 ---
 name: threads-content-calendar
-description: Plan and fill a Threads content calendar with ThreadGuru when the user asks to plan their week or the next two weeks, make a posting schedule, batch-write posts, or "post twice a day for 14 days". Writes drafts for empty slots and schedules them only after approval.
+description: Plan and fill a Threads content calendar with ThreadGuru when the user asks to plan their week or the next two weeks, make a posting schedule, batch-write posts, or "post twice a day for 14 days". Fills empty slots with drafts and schedules them only after approval. ThreadGuru's AI, an OpenAI model run through OpenRouter, writes the drafts.
 ---
 
 # Threads content calendar

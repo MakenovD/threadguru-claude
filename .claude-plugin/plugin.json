@@ -1,8 +1,8 @@
 {
   "name": "threadguru",
   "displayName": "ThreadGuru",
-  "version": "1.0.0",
-  "description": "Plan, write, schedule and publish Threads posts from Claude: drafts in your voice, a content calendar, replies under your own posts and growth analytics, through the official Threads API.",
+  "version": "1.0.1",
+  "description": "Plan, write, schedule and publish Threads posts from Claude, reply to or hide comments under your own posts, delete unpublished posts, change autopilot settings and read analytics, through the official Threads API. ThreadGuru's AI drafts are written by another AI model, not by Claude: OpenAI's GPT, run through OpenRouter, with an Anthropic model as backup.",
   "author": {
     "name": "Flowsell, Inc.",
     "email": "dear@threadguru.ai",
@@ -18,5 +18,8 @@
     "content",
     "creator"
   ],
-  "privacyPolicyUrl": "https://app.threadguru.ai/privacy"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://app.threadguru.ai/connector",
+  "privacyPolicyUrl": "https://app.threadguru.ai/privacy",
+  "termsOfServiceUrl": "https://app.threadguru.ai/terms"
 }

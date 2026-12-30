@@ -11,7 +11,7 @@ description: Plan a series of Threads posts with ThreadGuru when the user wants 
    - the problem or the story behind it;
    - a behind-the-scenes moment;
    - a question to the audience about the problem;
-   - proof: a result, a number, a reaction;
+   - proof: a real result, number or reaction the user gave you, never an invented one;
    - the announcement;
    - a reminder or last call;
    - a thank-you and first results after the launch.
