@@ -1,7 +1,7 @@
 {
   "name": "threadguru",
-  "displayName": "ThreadGuru",
-  "version": "1.0.1",
+  "displayName": "ThreadsGuru",
+  "version": "1.0.2",
   "description": "Plan, write, schedule and publish Threads posts from Claude, reply to or hide comments under your own posts, delete unpublished posts, change autopilot settings and read analytics, through the official Threads API. ThreadGuru's AI drafts are written by another AI model, not by Claude: OpenAI's GPT, run through OpenRouter, with an Anthropic model as backup.",
   "author": {
     "name": "Flowsell, Inc.",

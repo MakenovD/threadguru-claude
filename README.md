@@ -1,6 +1,6 @@
-# ThreadGuru
+# ThreadsGuru
 
-Plan, write, schedule and publish Threads posts without leaving Claude. ThreadGuru connects Claude to your own Threads accounts through the official Threads API and adds 10 skills for the work creators and small businesses do every week.
+Plan, write, schedule and publish Threads posts without leaving Claude. ThreadsGuru is the Claude plugin of [ThreadGuru](https://threadguru.ai), the service you sign in to. It connects Claude to your own Threads accounts through the official Threads API and adds 10 skills for the work creators and small businesses do every week.
 
 ## What you can ask
 
@@ -76,4 +76,4 @@ The server has no tools that pay, change your plan, give someone access, follow 
 - Terms: https://app.threadguru.ai/terms
 - Support: dear@threadguru.ai
 
-ThreadGuru is made by Flowsell, Inc. It is not affiliated with Meta or Threads.
+ThreadsGuru and ThreadGuru are made by Flowsell, Inc. They are not affiliated with Meta or Threads.
